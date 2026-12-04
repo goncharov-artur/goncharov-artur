@@ -22,4 +22,4 @@ Every image opens a live site. Best on a phone.
 
 ## Contact
 
-Telegram [@smirnovarturr](https://t.me/smirnovarturr) · paladei702@gmail.com
+Artur Goncharov · Telegram [@goncharovarturr](https://t.me/goncharovarturr) · paladei702@gmail.com
