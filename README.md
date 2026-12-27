@@ -20,6 +20,13 @@ Every image opens a live site. Best on a phone.
 - **White-label for studios** — the 3D or motion part of your client's site, under your brand.
 - **Bots and AI assistants** — answer customers, take orders, hand the tricky ones to you.
 
+## B2B Automation, ERP & Open-Source CLI Tools
+
+- **Live demos & free business tools:** [gad-production.ru/demo](https://gad-production.ru/demo/) · [gad-production.ru/instrumenty](https://gad-production.ru/instrumenty/)
+- **[datamatrix-chz-validator](https://github.com/goncharov-artur/datamatrix-chz-validator)** — GS1 DataMatrix / Chestny ZNAK (KIZ) validator, GTIN-14 Mod-10 checker & Cyrillic scanner layout recovery (Python, MIT)
+- **[ffd12-nds22-calculator](https://github.com/goncharov-artur/ffd12-nds22-calculator)** — Exact Decimal calculator & FFD 1.2 correction receipt JSON tag generator for VAT 22% / USN 5–7% (Python, MIT)
+- **[wb-ozon-sverka-starter](https://github.com/goncharov-artur/wb-ozon-sverka-starter)** — Wildberries & Ozon weekly CSV reconciliation CLI: payout formula, double logistics & penalty anomalies (Python, MIT)
+
 ## Contact
 
 Artur Goncharov · Telegram [@goncharovarturr](https://t.me/goncharovarturr) · paladei702@gmail.com
